@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.headphones-battery"
+          path="/org/gnome/shell/extensions/headphones-battery/">
+
+    <key name="panel-position" type="s">
+      <choices>
+        <choice value="left"/>
+        <choice value="center"/>
+        <choice value="right"/>
+      </choices>
+      <default>'right'</default>
+      <summary>Panel position</summary>
+      <description>Where to place the indicator in the GNOME Shell top bar.</description>
+    </key>
+
+    <key name="disconnected-mode" type="s">
+      <choices>
+        <choice value="icon-only"/>
+        <choice value="icon-and-status"/>
+        <choice value="hide"/>
+      </choices>
+      <default>'icon-only'</default>
+      <summary>Appearance when no audio device is connected</summary>
+      <description>Choose whether to show a muted icon, show the disconnected status text, or hide the indicator completely when no headphones or earbuds are connected.</description>
+    </key>
+
+    <key name="show-percentage-in-panel" type="b">
+      <default>true</default>
+      <summary>Show battery percentage in top bar</summary>
+      <description>Display the numeric battery percentage next to the device icon in the top bar.</description>
+    </key>
+
+    <key name="show-buds-breakdown-in-panel" type="b">
+      <default>true</default>
+      <summary>Show Left / Right / Case breakdown in top bar</summary>
+      <description>For earbuds that report individual batteries (such as Samsung Galaxy Buds), show L, R, and Case percentages directly in the top bar.</description>
+    </key>
+
+    <key name="show-device-name-in-panel" type="b">
+      <default>false</default>
+      <summary>Show device name in top bar</summary>
+      <description>Display the connected headphone or earbud name in the top bar.</description>
+    </key>
+
+    <key name="show-status-dot-in-panel" type="b">
+      <default>true</default>
+      <summary>Show connection status indicator in top bar</summary>
+      <description>Display a colored connection status dot next to the device icon.</description>
+    </key>
+
+    <key name="include-speakers" type="b">
+      <default>true</default>
+      <summary>Include Bluetooth speakers</summary>
+      <description>Also track Bluetooth and wireless speakers alongside headphones and earbuds.</description>
+    </key>
+
+    <key name="low-battery-threshold" type="i">
+      <range min="5" max="50"/>
+      <default>20</default>
+      <summary>Low battery warning threshold</summary>
+      <description>Percentage at or below which battery is highlighted as low.</description>
+    </key>
+
+    <key name="notify-low-battery" type="b">
+      <default>true</default>
+      <summary>Notify on low battery</summary>
+      <description>Send a desktop notification when a connected audio device drops to or below the low battery threshold.</description>
+    </key>
+
+    <key name="notify-connection-changes" type="b">
+      <default>false</default>
+      <summary>Notify on connection changes</summary>
+      <description>Send a desktop notification when headphones or earbuds connect or disconnect.</description>
+    </key>
+
+  </schema>
+</schemalist>

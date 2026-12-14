@@ -1,0 +1,14 @@
+{
+  "uuid": "headphones-battery@usman619.github.io",
+  "name": "Headphones & Buds Battery",
+  "description": "Display battery percentage and live connection status for Bluetooth and wireless headphones, earbuds, headsets, and speakers in the top bar.",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48"
+  ],
+  "version": 1,
+  "settings-schema": "org.gnome.shell.extensions.headphones-battery",
+  "url": "https://github.com/usman619/headphones-battery"
+}

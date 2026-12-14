@@ -1,0 +1,41 @@
+# Compiled GNOME Shell GSettings schemas & extension bundles
+schemas/gschemas.compiled
+*.shell-extension.zip
+*.zip
+locale/
+po/*.mo
+build/
+dist/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+*.orig
+*.swp
+*.swo
+*~
+
+# Editor & IDE files
+.vscode/
+.idea/
+.fleet/
+*.code-workspace
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Local environment files
+.env
+.env.*

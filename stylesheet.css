@@ -1,0 +1,562 @@
+/* Top-bar indicator layout */
+.hb-panel-box {
+    spacing: 5px;
+    padding: 0 3px;
+}
+
+.hb-panel-device-item {
+    spacing: 4px;
+}
+
+.hb-panel-label {
+    font-weight: 600;
+    font-size: 0.92em;
+}
+
+.hb-label-muted {
+    opacity: 0.65;
+    font-weight: 500;
+}
+
+.hb-label-connecting {
+    color: #f5c211;
+    font-weight: 600;
+}
+
+.hb-panel-separator {
+    opacity: 0.45;
+    padding: 0 2px;
+}
+
+.hb-panel-extra {
+    font-size: 0.82em;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 99px;
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.hb-icon-muted {
+    opacity: 0.55;
+}
+
+/* Status dots */
+.hb-status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 99px;
+}
+
+.hb-dot-connected {
+    background-color: #33d17a;
+}
+
+.hb-dot-connecting {
+    background-color: #f5c211;
+}
+
+.hb-dot-low {
+    background-color: #ff7800;
+}
+
+.hb-dot-critical {
+    background-color: #e01b24;
+}
+
+.hb-dot-disconnected {
+    background-color: rgba(160, 160, 160, 0.55);
+}
+
+/* Battery severity colors */
+.hb-level-high {
+    color: #33d17a;
+}
+
+.hb-level-medium {
+    color: #f6d32d;
+}
+
+.hb-level-low {
+    color: #ff7800;
+}
+
+.hb-level-critical {
+    color: #e01b24;
+}
+
+/* Dropdown menu */
+.hb-menu {
+    min-width: 310px;
+}
+
+.hb-header-item {
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+.hb-header-box {
+    spacing: 8px;
+}
+
+.hb-header-title {
+    font-weight: 700;
+    font-size: 1.05em;
+}
+
+.hb-header-subtitle-box {
+    spacing: 6px;
+    margin-top: 2px;
+}
+
+.hb-header-subtitle {
+    font-size: 0.85em;
+    opacity: 0.72;
+}
+
+.hb-icon-button {
+    padding: 6px;
+    border-radius: 99px;
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.hb-icon-button:hover,
+.hb-icon-button:focus {
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+.hb-icon-button:active {
+    background-color: rgba(255, 255, 255, 0.26);
+}
+
+/* Active device card */
+.hb-card-menu-item {
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+
+.hb-device-card {
+    spacing: 10px;
+    padding: 11px 12px;
+    border-radius: 12px;
+    background-color: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.hb-card-top-row {
+    spacing: 10px;
+}
+
+.hb-icon-badge {
+    width: 34px;
+    height: 34px;
+    border-radius: 99px;
+}
+
+.hb-icon-badge-active {
+    background-color: rgba(51, 209, 122, 0.16);
+}
+
+.hb-icon-badge-muted {
+    width: 30px;
+    height: 30px;
+    background-color: rgba(255, 255, 255, 0.07);
+}
+
+.hb-card-info {
+    spacing: 2px;
+}
+
+.hb-device-name {
+    font-weight: 700;
+    font-size: 0.98em;
+    max-width: 165px;
+}
+
+.hb-device-name-muted {
+    font-weight: 600;
+    opacity: 0.88;
+}
+
+.hb-status-row {
+    spacing: 6px;
+}
+
+.hb-status-text {
+    font-size: 0.84em;
+    opacity: 0.78;
+}
+
+.hb-status-connecting,
+.hb-status-disconnecting {
+    color: #f5c211;
+    opacity: 1;
+}
+
+/* Battery bar */
+.hb-battery-row {
+    spacing: 8px;
+    padding-top: 2px;
+}
+
+.hb-battery-track {
+    height: 7px;
+    width: 160px;
+    border-radius: 99px;
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.hb-battery-fill {
+    height: 7px;
+    border-radius: 99px;
+}
+
+.hb-fill-high {
+    background-color: #33d17a;
+}
+
+.hb-fill-medium {
+    background-color: #f6d32d;
+}
+
+.hb-fill-low {
+    background-color: #ff7800;
+}
+
+.hb-fill-critical {
+    background-color: #e01b24;
+}
+
+.hb-battery-percent {
+    font-weight: 700;
+    font-size: 0.95em;
+    min-width: 38px;
+    text-align: right;
+}
+
+/* Multi-battery earbuds breakdown (Left / Right / Case) */
+.hb-buds-breakdown {
+    spacing: 7px;
+    padding-top: 4px;
+}
+
+.hb-breakdown-row {
+    spacing: 8px;
+}
+
+.hb-breakdown-tag {
+    font-size: 0.76em;
+    font-weight: 700;
+    min-width: 20px;
+    padding: 2px 0;
+    text-align: center;
+    border-radius: 6px;
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.hb-breakdown-label-col {
+    min-width: 58px;
+}
+
+.hb-breakdown-title {
+    font-size: 0.86em;
+    font-weight: 600;
+}
+
+.hb-breakdown-hint {
+    font-size: 0.74em;
+    opacity: 0.62;
+}
+
+.hb-breakdown-track {
+    height: 6px;
+    width: 110px;
+    border-radius: 99px;
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.hb-fill-stale {
+    opacity: 0.55;
+}
+
+.hb-breakdown-percent {
+    font-weight: 700;
+    font-size: 0.9em;
+    min-width: 42px;
+    text-align: right;
+}
+
+/* Action buttons */
+.hb-action-button {
+    padding: 5px 11px;
+    border-radius: 8px;
+    font-size: 0.85em;
+    font-weight: 600;
+}
+
+.hb-action-connect {
+    background-color: rgba(53, 132, 228, 0.85);
+    color: #ffffff;
+}
+
+.hb-action-connect:hover,
+.hb-action-connect:focus {
+    background-color: #3584e4;
+}
+
+.hb-action-disconnect {
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.hb-action-disconnect:hover,
+.hb-action-disconnect:focus {
+    background-color: rgba(224, 27, 36, 0.72);
+    color: #ffffff;
+}
+
+.hb-action-disabled {
+    opacity: 0.4;
+}
+
+/* Disconnected / paired list */
+.hb-section-header-item {
+    padding-top: 4px;
+    padding-bottom: 2px;
+}
+
+.hb-section-title {
+    font-size: 0.82em;
+    font-weight: 700;
+    opacity: 0.6;
+}
+
+.hb-disconnected-item {
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+
+.hb-disconnected-row {
+    spacing: 10px;
+}
+
+/* Empty & banner states */
+.hb-empty-item {
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+.hb-no-connected-banner {
+    spacing: 10px;
+    padding: 8px 10px;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.hb-empty-box {
+    spacing: 6px;
+    padding: 12px 10px;
+}
+
+.hb-empty-icon {
+    opacity: 0.45;
+    margin-bottom: 4px;
+}
+
+.hb-empty-title {
+    font-weight: 700;
+    font-size: 1em;
+}
+
+.hb-empty-desc {
+    font-size: 0.85em;
+    opacity: 0.7;
+    max-width: 260px;
+}
+
+.hb-muted-note {
+    font-size: 0.85em;
+    opacity: 0.72;
+}
+
+.hb-error-label {
+    font-size: 0.82em;
+    color: #ff7b63;
+}
+
+/* Collapsible controls dropdown row inside cards */
+.hb-expander-button {
+    padding: 5px 8px;
+    margin-top: 2px;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.06);
+}
+
+.hb-expander-button:hover,
+.hb-expander-button:focus {
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.hb-expander-button:active {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.hb-expander-open {
+    background-color: rgba(255, 255, 255, 0.11);
+}
+
+.hb-expander-row {
+    spacing: 6px;
+}
+
+.hb-expander-label {
+    font-size: 0.82em;
+    font-weight: 600;
+    opacity: 0.88;
+}
+
+.hb-expander-summary {
+    font-size: 0.78em;
+    opacity: 0.65;
+}
+
+.hb-expander-chevron {
+    opacity: 0.75;
+}
+
+/* Audio & Galaxy Buds Live Controls */
+.hb-controls-block {
+    spacing: 7px;
+    padding-top: 6px;
+    margin-top: 2px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.hb-control-heading {
+    font-size: 0.78em;
+    font-weight: 700;
+    opacity: 0.68;
+    padding-top: 2px;
+}
+
+.hb-control-heading-inline {
+    font-size: 0.84em;
+    font-weight: 600;
+    opacity: 0.85;
+}
+
+.hb-segmented-row {
+    spacing: 5px;
+}
+
+.hb-pill-button {
+    padding: 5px 8px;
+    border-radius: 8px;
+    font-size: 0.81em;
+    font-weight: 600;
+    background-color: rgba(255, 255, 255, 0.09);
+    text-align: center;
+}
+
+.hb-pill-button:hover,
+.hb-pill-button:focus {
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+.hb-pill-button:active {
+    background-color: rgba(255, 255, 255, 0.25);
+}
+
+.hb-pill-compact {
+    padding: 4px 5px;
+    font-size: 0.77em;
+}
+
+.hb-pill-active {
+    background-color: rgba(53, 132, 228, 0.85);
+    color: #ffffff;
+}
+
+.hb-pill-active:hover,
+.hb-pill-active:focus {
+    background-color: #3584e4;
+}
+
+.hb-pill-stop-active {
+    background-color: rgba(224, 27, 36, 0.72);
+    color: #ffffff;
+}
+
+.hb-pill-stop-active:hover,
+.hb-pill-stop-active:focus {
+    background-color: #e01b24;
+}
+
+.hb-toggle-row {
+    spacing: 8px;
+    padding-top: 2px;
+}
+
+.hb-touchpad-button {
+    min-width: 78px;
+}
+
+.hb-output-button {
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-size: 0.81em;
+    font-weight: 600;
+    background-color: rgba(255, 255, 255, 0.09);
+    text-align: center;
+}
+
+.hb-output-button:hover,
+.hb-output-button:focus {
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+.hb-output-active {
+    background-color: rgba(51, 209, 122, 0.18);
+    color: #33d17a;
+}
+
+.hb-output-active:hover,
+.hb-output-active:focus {
+    background-color: rgba(51, 209, 122, 0.18);
+}
+
+.hb-volume-row {
+    spacing: 8px;
+    padding-top: 2px;
+}
+
+.hb-mute-button {
+    padding: 5px;
+    border-radius: 99px;
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.hb-mute-button:hover,
+.hb-mute-button:focus {
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+.hb-mute-active {
+    background-color: rgba(224, 27, 36, 0.35);
+    color: #ff7b63;
+}
+
+.hb-volume-slider {
+    min-width: 140px;
+    height: 18px;
+}
+
+.hb-volume-percent {
+    font-size: 0.85em;
+    font-weight: 700;
+    min-width: 36px;
+    text-align: right;
+    opacity: 0.88;
+}
+
+.hb-speakers-card {
+    background-color: rgba(255, 255, 255, 0.05);
+}
